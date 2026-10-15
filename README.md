@@ -9,8 +9,7 @@ AI（プロンプトエンジニアリング・制御）とWeb運用をメイン
 - **SEO & Web Operation**: SEOを意識したホームページの構築・運用・最適化。
 
 ### 🛠️ Future Challenge (Low-Level)
-- **OS Customization**: DebianベースOSの軽量化・デザイン変更に挑戦中。
-- **Bootloader**: ロゴ表示とBeep音付きの自作ブートローダー開発を計画しています（いつかカーネル自作へ！）。
+- **OS Customization**: DebianベースOSの軽量化・デザイン変更の開発。
 
 ---
 
